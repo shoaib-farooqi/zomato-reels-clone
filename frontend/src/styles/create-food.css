@@ -1,0 +1,76 @@
+@import './variables.css';
+
+* { box-sizing: border-box }
+
+.create-food-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 1rem;
+  background: var(--bg);
+}
+
+.card {
+  width: 100%;
+  max-width: 720px;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.card-header { margin-bottom: 0.75rem }
+.card-title { font-size: 1.125rem; margin: 0 }
+.card-desc { color: var(--muted); margin-top: 0.25rem }
+
+.create-form { display: grid; gap: 0.75rem }
+.field { display: flex; flex-direction: column }
+.label { color: var(--muted); font-size: 0.85rem; margin-bottom: 0.35rem }
+.input {
+  appearance: none;
+  border: 1px solid transparent;
+  background: var(--input-bg);
+  color: var(--text);
+  padding: 0.65rem 0.75rem;
+  border-radius: 8px;
+}
+.textarea { resize: vertical; min-height: 64px }
+
+.preview { margin: 0.5rem 0 }
+.preview-video { width: 100%; height: auto; border-radius: 8px; background: #000 }
+
+.preview-meta { display: flex; align-items: center; justify-content: space-between; margin-top: 0.5rem }
+.file-name { color: var(--muted); font-size: 0.95rem }
+.preview-actions { display: flex; gap: 0.5rem }
+
+/* Video uploader styles */
+.file-input-hidden { display: none }
+.video-uploader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px dashed rgba(0,0,0,0.06);
+  background: linear-gradient(180deg, rgba(0,0,0,0.02), transparent);
+  color: var(--muted);
+  cursor: pointer;
+  text-align: center;
+}
+.video-uploader:focus { outline: 2px solid rgba(34,211,238,0.18) }
+.video-icon { width: 48px; height: 48px; color: var(--accent) }
+.uploader-text { font-weight: 600; color: var(--text) }
+.uploader-sub { font-size: 0.85rem; color: var(--muted) }
+
+.actions { display: flex; gap: 0.6rem; align-items: center; justify-content: flex-end; margin-top: 0.5rem }
+.btn { background: var(--accent); color: var(--accent-foreground); padding: 0.65rem 0.9rem; border: none; border-radius: 10px; cursor: pointer; font-weight: 600 }
+.btn.ghost { background: transparent; color: var(--text); border: 1px solid rgba(0,0,0,0.06) }
+
+@media (min-width: 640px) {
+  .card { padding: 1.5rem }
+  .card-title { font-size: 1.25rem }
+}
